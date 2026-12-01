@@ -293,6 +293,8 @@ cc_library_static {
     header_libs: [
         "libc_uapi_headers",
     ],
+    // Bulk-suppressed; see b/590858641 for details
+    cflags: ["-Wno-unterminated-string-initialization"],
 }
 
 // Musl sources that are compiled with -O3
