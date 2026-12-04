@@ -264,6 +264,31 @@ cc_library {
     header_libs: [
         "libc_uapi_headers",
     ],
+    dist: {
+        targets: ["libc_musl"],
+    },
+    target: {
+        linux_musl_x86: {
+            dist: {
+                dir: "linux_musl/x86",
+            },
+        },
+        linux_musl_x86_64: {
+            dist: {
+                dir: "linux_musl/x86_64",
+            },
+        },
+        linux_musl_arm: {
+            dist: {
+                dir: "linux_musl/arm",
+            },
+        },
+        linux_musl_arm64: {
+            dist: {
+                dir: "linux_musl/arm64",
+            },
+        },
+    },
 }
 
 // All the static parts of the main musl libc.  Don't use this directly, use
